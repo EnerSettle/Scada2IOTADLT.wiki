@@ -17,3 +17,11 @@ In 1998, Szabo designed a mechanism for a decentralized digital currency he call
 In Szabo’s bit gold structure, a participant would dedicate computer power to solving cryptographic puzzles. In a bit gold network, solved puzzles would be sent to the Byzantine fault-tolerant public registry and assigned to the public key of the solver. Each solution would become part of the next challenge, creating a growing chain of new property. This aspect of the system provided a way for the network to verify and time-stamp new coins, because unless a majority of the parties agreed to accept new solutions, they couldn’t start on the next puzzle.[14][15]
 
 When attempting to design transactions with a digital coin, you run into the "double-spending problem." Once data have been created, reproducing them is a simple matter of copying and pasting. Most digital currencies solve the problem by relinquishing some control to a central authority, which keeps track of each account’s balance. This was an unacceptable solution for Szabo. "I was trying to mimic as closely as possible in cyberspace the security and trust characteristics of gold, and chief among those is that it doesn’t depend on a trusted central authority," he said.[11]
+
+ Nick Szabo (NS) speculation he might be Satoshi Nakamoto (SN)  curious reversal  of initials?
+
+Regardless, dig in and learn.., be humble..
+
+https://archive.is/H8UGk
+
+https://archive.is/QucLS
