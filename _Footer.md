@@ -1,0 +1,1 @@
+EnerSettle is GPLv3 Project placed into the Public domain email robert.reive@gmail.com if you wish to join in and help.
